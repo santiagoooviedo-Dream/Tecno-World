@@ -1,0 +1,237 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: "Poppins", sans-serif;
+    background: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+header {
+    background: #0c1d36;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+}
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 18px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo h1 {
+    color: #00e1ff;
+    font-size: 28px;
+    font-weight: 700;
+}
+.nav-link {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+.nav-link a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+.nav-link a:hover {
+    color: #00e1ff;
+}
+.hero {
+    height: 80vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.5)),
+        url("https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200&q=80")
+        center/cover no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+.hero-content h2 {
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+.hero-content p {
+    font-size: 18px;
+}
+.cta-button {
+    margin-top: 20px;
+    background: #00e1ff;
+    padding: 14px 30px;
+    border: none;
+    color: #000;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: 0.3s;
+}
+.cta-button:hover {
+    background: #fff;
+}
+.products {
+    max-width: 1200px;
+    margin: 50px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    padding: 0 20px;
+}
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    cursor: pointer;
+}
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+.card h2 {
+    color: #0c1d36;
+}
+.card p {
+    color: #555;
+}
+.menu-section {
+    padding: 50px 20px;
+}
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 25px;
+    color: #0c1d36;
+}
+.menu-grid {
+    display: grid;
+    max-width: 1200px;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 30px;
+    margin: auto;
+}
+.menu-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+.menu-card:hover {
+    transform: translateY(-8px);
+}
+.menu-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+.card-content {
+    padding: 18px;
+}
+.card-content h3 {
+    color: #0c1d36;
+    margin: 10px 0;
+}
+.price {
+    display: inline-block;
+    margin: 10px 0;
+    background: #0c1d36;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 8px;
+}
+.order-btn {
+    margin-top: 10px;
+    width: 100%;
+    padding: 12px;
+    background: #00e1ff;
+    color: #000;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.order-btn:hover {
+    background: #fff;
+    border: 1px solid #00e1ff;
+}
+.promo-section {
+    background: #0c1d36;
+    text-align: center;
+    padding: 60px 20px;
+    color: white;
+    margin-top: 40px;
+}
+
+.section-subtitle {
+    margin: 8px 0 20px;
+    font-size: 18px;
+}
+#btn-ver-ofertas {
+    background: #00e1ff;
+    padding: 14px 30px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    color: #000;
+    transition: 0.3s;
+}
+#btn-ver-ofertas:hover {
+    background: #fff;
+}
+footer {
+    background: #07101f;
+    color: white;
+    padding: 40px 20px;
+    margin-top: 40px;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+.footer-section h1,
+.footer-section h2 {
+    color: #00e1ff;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    font-size: 14px;
+    opacity: 0.7;
+}
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .nav-link {
+        width: 100%;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .nav-link a {
+        font-size: 14px;
+        padding: 5px 8px;
+    }
+}
